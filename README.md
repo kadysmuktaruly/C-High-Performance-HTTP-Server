@@ -16,3 +16,22 @@ separation of networking layers
 scalable backend architecture
 
 This mirrors how systems like Nginx, Redis, and many trading systems operate.
+
+
+ARCHITECTURE:
+
+Client (curl/browser)
+        ↓
+TCP Socket
+        ↓
+Acceptor (listening socket)
+        ↓
+Poller (kqueue)
+        ↓
+EventLoop
+        ↓
+Connection handling
+        ↓
+HTTP response
+
+
